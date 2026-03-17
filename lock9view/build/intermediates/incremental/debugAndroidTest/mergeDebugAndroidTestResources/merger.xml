@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merger version="3"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config=":lock9view$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\build\intermediates\packaged_res\debug"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config=":lock9view" from-dependency="true" generated-set=":lock9view$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\build\intermediates\packaged_res\debug"><file path="C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\build\intermediates\packaged_res\debug\values\values.xml" qualifiers=""><declare-styleable name="Lock9View">
+        <attr format="color|reference" name="lock9_nodeSrc"/>
+        <attr format="color|reference" name="lock9_nodeOnSrc"/>
+        <attr format="dimension" name="lock9_nodeSize"/>
+        <attr format="dimension" name="lock9_nodeAreaExpand"/>
+        <attr format="reference" name="lock9_nodeOnAnim"/>
+        <attr format="color" name="lock9_lineColor"/>
+        <attr format="dimension" name="lock9_lineWidth"/>
+        <attr format="dimension" name="lock9_padding"/>
+        <attr format="dimension" name="lock9_spacing"/>
+        <attr format="boolean" name="lock9_autoLink"/>
+        <attr format="boolean" name="lock9_enableVibrate"/>
+        <attr format="integer" name="lock9_vibrateTime"/>
+    </declare-styleable></file></source></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="androidTest$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\src\androidTest\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="androidTest" generated-set="androidTest$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\src\androidTest\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="androidTestDebug$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\src\androidTestDebug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="androidTestDebug" generated-set="androidTestDebug$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\src\androidTestDebug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\build\generated\res\resValues\androidTest\debug"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\build\generated\res\resValues\androidTest\debug"/></dataSet><mergedItems><configuration qualifiers=""><declare-styleable name="Lock9View">
+        <attr format="color|reference" name="lock9_nodeSrc"/>
+        <attr format="color|reference" name="lock9_nodeOnSrc"/>
+        <attr format="dimension" name="lock9_nodeSize"/>
+        <attr format="dimension" name="lock9_nodeAreaExpand"/>
+        <attr format="reference" name="lock9_nodeOnAnim"/>
+        <attr format="color" name="lock9_lineColor"/>
+        <attr format="dimension" name="lock9_lineWidth"/>
+        <attr format="dimension" name="lock9_padding"/>
+        <attr format="dimension" name="lock9_spacing"/>
+        <attr format="boolean" name="lock9_autoLink"/>
+        <attr format="boolean" name="lock9_enableVibrate"/>
+        <attr format="integer" name="lock9_vibrateTime"/>
+    </declare-styleable></configuration></mergedItems></merger>

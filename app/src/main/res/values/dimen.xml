@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="default_button_size">60dp</dimen>
+    <dimen name="default_delete_button_size">27dp</dimen>
+    <dimen name="default_dimension">100dp</dimen>
+    <dimen name="default_dot_diameter">13dp</dimen>
+    <dimen name="default_dot_spacing">12dp</dimen>
+    <dimen name="default_horizontal_spacing">32dp</dimen>
+    <dimen name="default_text_size">30sp</dimen>
+    <dimen name="default_vertical_spacing">0dp</dimen>
+
+    <dimen name="eu_consent_dialog_margin_left">8dp</dimen>
+    <dimen name="eu_consent_dialog_margin_right">8dp</dimen>
+    <dimen name="eu_consent_effect_thumb_padding">3dp</dimen>
+    <dimen name="eu_consent_effect_thumb_paddingleft">3dp</dimen>
+    <dimen name="eu_consent_setting_card_height">420dp</dimen>
+    <dimen name="eu_consent_setting_rel_height">60dp</dimen>
+    <dimen name="eu_consent_setting_text_size_summary">14sp</dimen>
+    <dimen name="eu_consent_setting_text_size_title">16sp</dimen>
+    <dimen name="eu_consent_setting_view_height">0.3dp</dimen>
+    <dimen name="eu_dialog_margin_left">8dp</dimen>
+    <dimen name="eu_dialog_margin_right">8dp</dimen>
+    <dimen name="ad_side_margin">@dimen/_5sdp</dimen>
+</resources>

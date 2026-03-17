@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.ACTION_MANAGE_OVERLAY_PERMISSION" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" />
+    <uses-permission android:name="android.permission.USAGE_STATS_PERMISSION" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    <uses-permission android:name="android.permission.REORDER_TASKS" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:largeHeap="true"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar.FullScreen"
+        android:usesCleartextTraffic="true">
+
+        <activity
+            android:name=".ui.main.StartActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name=".ui.main.AppLock.App_Lock_Pin_Activity22"
+            android:exported="false"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name=".ui.main.AppLock.Applockscreen.App_lockForgetPassword"
+            android:enabled="true"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:launchMode="singleInstance"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name=".ui.main.AppLock.Applockscreen.App_lock_PatternPasswordActivity"
+            android:enabled="true"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:launchMode="singleInstance"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name=".ui.main.AppLock.Applockscreen.App_Lock_Pin_Activity"
+            android:enabled="true"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:launchMode="singleInstance"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.main.AppLock.Applockscreen.App_lockCurrentTimeActivity"
+            android:enabled="true"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:launchMode="singleInstance"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.main.AppLock.Applockscreen.app_lock_voice"
+            android:enabled="true"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:launchMode="singleInstance"
+            android:showOnLockScreen="true"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".app_lock_voice2"
+            android:enabled="true"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:launchMode="singleInstance"
+            android:showOnLockScreen="true"
+            android:screenOrientation="portrait" />
+
+        <activity android:name=".App_Lock_Pin_Activity2"
+            android:screenOrientation="portrait"/>
+        <activity android:name=".App_lock_PatternPasswordActivity2"
+            android:screenOrientation="portrait"/>
+        <activity android:name=".App_lockCurrentTimeActivity2"
+            android:screenOrientation="portrait"/>
+        <activity android:name=".App_lockForgetPassword2"
+            android:screenOrientation="portrait"/>
+
+
+        <activity
+            android:name=".ui.main.AppLock.PinAppLockActivity"
+            android:exported="true"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.main.AppLock.SetVoiceAppLockActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:screenOrientation="nosensor"
+            android:showOnLockScreen="true"
+            android:taskAffinity="" />
+        <activity
+            android:name=".ui.main.AppLock.SetLockActivity"
+            android:exported="true"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.main.AppLock.AppListActivity"
+            android:exported="true"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.main.AppLock.AppLockActivity"
+            android:exported="true"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.main.PatternLockDemo.PatternLockActivity"
+            android:exported="true"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.main.PatternLockDemo.PatternPasswordActivity"
+            android:exported="true"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".ui.main.pinlock.PinLockActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.main.ForgetPassword"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.main.SecurityQuestion"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.main.LockActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.main.currenttime.SetCurrentTimeActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.main.currenttime.CurrentTimeActivity"
+            android:theme="@style/DialogTheme.NoTitle"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.main.ThemesActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.main.voicelock.SetVoiceLockActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:showOnLockScreen="true" />
+        <activity
+            android:name=".ui.main.HomeActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.main.voicelock.VoiceLockActivity"
+            android:screenOrientation="portrait" />
+
+<!--        <activity android:name=".ui.main.AppLock.VoiceAppLockActivity"-->
+<!--            android:screenOrientation="portrait"/>-->
+
+        <receiver
+            android:name=".LockReceiver"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.SCREEN_ON" />
+                <action android:name="android.intent.action.SCREEN_OFF" />
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+                <action android:name="com.htc.intent.action.QUICKBOOT_POWERON" />
+            </intent-filter>
+        </receiver>
+
+        <service
+            android:name=".Service.LockScreenService"
+            android:enabled="true"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:foregroundServiceType="microphone"
+            android:launchMode="singleInstance"
+            android:permission="android.permission.BIND_JOB_SERVICE|android.permission.FOREGROUND_SERVICE_MICROPHONE"
+            android:screenOrientation="portrait"/>
+        <service
+            android:name=".Service.AppLockService"
+            android:enabled="true"
+            android:exported="true"
+            android:foregroundServiceType="microphone"
+            android:launchMode="singleInstance"
+            android:permission="android.permission.FOREGROUND_SERVICE_MICROPHONE"
+            android:screenOrientation="portrait"/>
+
+        <receiver
+            android:name=".newLockReceiver"
+            android:enabled="true"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.SCREEN_ON" />
+                <action android:name="android.intent.action.SCREEN_OFF" />
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+                <action android:name="com.htc.intent.action.QUICKBOOT_POWERON" />
+            </intent-filter>
+        </receiver>
+
+        <!-- AD -->
+        <activity
+            android:name=".PrivacyPolicyActivity"
+            android:screenOrientation="portrait" />
+
+        <receiver
+            android:name=".GetFile.GetInnerFile"
+            android:enabled="true"
+            android:exported="false" />
+        <receiver
+            android:name=".GetFile.GetFolder"
+            android:enabled="true"
+            android:exported="false" />
+
+        <!-- AD -->
+        <activity
+            android:name="com.google.android.gms.ads.AdActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" />
+
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="@string/admob_app_id" />
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" />
+        <meta-data
+            android:name="com.google.android.gms.ads.AD_MANAGER_APP"
+            android:value="true" />
+        <meta-data
+            android:name="com.google.android.gms.ads.flag.OPTIMIZE_INITIALIZATION"
+            android:value="true" />
+        <meta-data
+            android:name="com.google.android.gms.ads.flag.OPTIMIZE_AD_LOADING"
+            android:value="true" />
+        <!-- AD -->
+
+    </application>
+
+</manifest>

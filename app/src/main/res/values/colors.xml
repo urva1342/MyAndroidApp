@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="greyish">#aaa8a8</color>
+    <color name="codeGray">#e7e7e7</color>
+    <color name="colorAccent">#536dfe</color>
+    <color name="colorAccent1">#ff4081</color>
+    <color name="colorError">#ef5350</color>
+    <color name="colorInfo">#29b6f6</color>
+    <color name="colorPrimary">#413f3f</color>
+    <color name="colorPrimary1">#3f51b5</color>
+    <color name="colorPrimaryDark">#000a1d</color>
+    <color name="colorPrimaryDark2">#303f9f</color>
+    <color name="colorPrimarys">#e91e63</color>
+    <color name="colorSuccess">#66bb6a</color>
+    <color name="colorWarning">#ffa726</color>
+    <color name="eu_consent__button_stroke_color">#333333</color>
+    <color name="eu_consent_black">#000000</color>
+    <color name="eu_consent_button_normal_color">#00000000</color>
+    <color name="eu_consent_button_press_color">#e5e5e5</color>
+    <color name="eu_consent_dialog_bg_color">#f7f7f7</color>
+    <color name="eu_consent_dialog_button_normal_color">#00000000</color>
+    <color name="eu_consent_dialog_button_press_color">#e7e7e7</color>
+    <color name="eu_consent_dialog_button_text_color">#699ef4</color>
+    <color name="eu_consent_dialog_button_text_select_color">#f46973</color>
+    <color name="eu_consent_dialog_header_color">#444444</color>
+    <color name="eu_consent_dialog_message_color">#666666</color>
+    <color name="eu_consent_material_blue">#333333</color>
+    <color name="eu_consent_material_green">#40fd6f</color>
+    <color name="eu_consent_material_red">#fd5151</color>
+    <color name="eu_consent_mywork_bg_normal">#da4c96</color>
+    <color name="eu_consent_mywork_bg_pressed">#933566</color>
+    <color name="eu_consent_native_ad_text_bg">#0072ff</color>
+    <color name="eu_consent_native_ad_txt_border_color">#e53b3b</color>
+    <color name="eu_consent_native_border_color">#e68d01</color>
+    <color name="eu_consent_native_install_btn_color">#333333</color>
+    <color name="eu_consent_native_install_btn_press_color">#333333</color>
+    <color name="eu_consent_native_off_white_color">#eaf3ff</color>
+    <color name="eu_consent_native_text_color_summery">#555555</color>
+    <color name="eu_consent_native_text_color_title">#333333</color>
+    <color name="eu_consent_rel_press_color">#d0d0d0</color>
+    <color name="eu_consent_setting_rel_press_color">#d0d0d0</color>
+    <color name="eu_consent_setting_text_color_summery">#555555</color>
+    <color name="eu_consent_setting_text_color_title">#333333</color>
+    <color name="eu_consent_setting_view_color">#666666</color>
+    <color name="eu_consent_start_bg_normal">#8237b0</color>
+    <color name="eu_consent_start_bg_pressed">#491f63</color>
+    <color name="eu_consent_text_color">#6e6e6e</color>
+    <color name="eu_consent_text_color_summery">#e4e4e4</color>
+    <color name="eu_consent_text_color_title">#ffffff</color>
+    <color name="eu_consent_text_hint_color">#666666</color>
+    <color name="eu_consent_transparent">#00000000</color>
+    <color name="eu_consent_view_color">#cccccc</color>
+    <color name="eu_consent_white">#ffffff</color>
+    <color name="dialog_bg_color">#f7f7f7</color>
+    <color name="dialog_button_normal_color">#00000000</color>
+    <color name="dialog_button_press_color">#e7e7e7</color>
+    <color name="dialog_button_text_color">#699ef4</color>
+    <color name="dialog_button_text_select_color">#f46973</color>
+    <color name="dialog_header_color">#0b0b0b</color>
+    <color name="dialog_message_color">#808080</color>
+    <color name="iconColor">#a9b4b7</color>
+
+    <!--    AD-->
+<!--    <color name="dialog_bg_color">#f7f7f7</color>-->
+    <color name="dialog_blue">#29A2E4</color>
+    <color name="consent_button_stroke_color">#666666</color>
+
+    <!--    AD-->
+
+    <color name="blue_button_click">#29A2E4</color>
+    <color name="native_ad_text_bg">#61a045</color>
+    <color name="native_install_btn_color">#FF4551</color>
+    <color name="native_install_btn_press_color">#e6000f</color>
+    <color name="native_ad_color">#FF4551</color>
+
+
+</resources>

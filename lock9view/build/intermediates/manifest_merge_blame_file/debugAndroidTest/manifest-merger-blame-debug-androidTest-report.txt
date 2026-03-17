@@ -1,0 +1,38 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.takwolf.android.lock9view.test" >
+4
+5    <uses-sdk
+5-->C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest17586867298226959152.xml:5:5-74
+6        android:minSdkVersion="24"
+6-->C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest17586867298226959152.xml:5:15-41
+7        android:targetSdkVersion="24" />
+7-->C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest17586867298226959152.xml:5:42-71
+8
+9    <instrumentation
+9-->C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest17586867298226959152.xml:11:5-15:84
+10        android:name="android.test.InstrumentationTestRunner"
+10-->C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest17586867298226959152.xml:11:22-75
+11        android:functionalTest="false"
+11-->C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest17586867298226959152.xml:14:22-52
+12        android:handleProfiling="false"
+12-->C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest17586867298226959152.xml:13:22-53
+13        android:label="Tests for com.takwolf.android.lock9view.test"
+13-->C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest17586867298226959152.xml:15:22-82
+14        android:targetPackage="com.takwolf.android.lock9view.test" />
+14-->C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest17586867298226959152.xml:12:22-80
+15
+16    <uses-permission android:name="android.permission.VIBRATE" />
+16-->[:lock9view] C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\build\intermediates\merged_manifest\debug\AndroidManifest.xml:7:5-66
+16-->[:lock9view] C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\build\intermediates\merged_manifest\debug\AndroidManifest.xml:7:22-63
+17
+18    <application
+18-->C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest17586867298226959152.xml:7:5-9:19
+19        android:debuggable="true"
+20        android:extractNativeLibs="false" >
+21        <uses-library android:name="android.test.runner" />
+21-->C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest17586867298226959152.xml:8:9-60
+21-->C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest17586867298226959152.xml:8:23-57
+22    </application>
+23
+24</manifest>

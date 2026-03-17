@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="PinLockView">styels</declare-styleable>
+
+    <attr name="pinLength" format="integer">
+    </attr>
+</resources>

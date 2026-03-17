@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="CustomAlertDialog">attrs</style>
+
+
+    <style name="PinLock" >
+        <item name="pinLength">4</item>
+
+
+    </style>
+
+    <style name="TransparentDialog" parent="@style/Theme.AppCompat.Dialog">
+        <item name="android:windowBackground">#00000000</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+    </style>
+    <style name="TransparentBackground" parent="@android:style/Theme.Dialog">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <!--         <item name="android:windowAnimationStyle">@style/customDialogAnimation</item> -->
+    </style>
+
+    <style name="SCBSwitch">
+        <item name="colorControlActivated">#f1f1f1</item>
+        <item name="colorSwitchThumbNormal">#dc2b1e</item>
+    </style>
+
+    <style name="DialogTheme.NoTitle" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">#00000000</item>
+    </style>
+
+    <style name="CustomSpinnerStyle" parent="Widget.AppCompat.Spinner">
+<!--        <item name="android:textColor">#FFFFFF</item>-->
+<!--        <item name="android:popupBackground">#2A2A2A</item>-->
+    </style>
+
+</resources>

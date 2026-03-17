@@ -1,0 +1,21 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="bot.box.appusage" >
+4
+5    <uses-sdk android:minSdkVersion="24" />
+6
+7    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+7-->C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\appusagemonitor\src\main\AndroidManifest.xml:3:5-75
+7-->C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\appusagemonitor\src\main\AndroidManifest.xml:3:22-72
+8
+9    <application>
+9-->C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\appusagemonitor\src\main\AndroidManifest.xml:4:5-8:19
+10        <provider
+10-->C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\appusagemonitor\src\main\AndroidManifest.xml:5:9-7:71
+11            android:name="bot.box.appusage.provider.AppUsageProvider"
+11-->C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\appusagemonitor\src\main\AndroidManifest.xml:6:13-70
+12            android:authorities="${applicationId}.AppUsageProvider" />
+12-->C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\appusagemonitor\src\main\AndroidManifest.xml:7:13-68
+13    </application>
+14
+15</manifest>

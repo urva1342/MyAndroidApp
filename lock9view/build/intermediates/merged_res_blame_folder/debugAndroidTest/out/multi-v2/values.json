@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.takwolf.android.lock9view.test.lock9view-mergeDebugAndroidTestResources-1:/values/values.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Urva Patel\\Downloads\\VoiceLockUnlock_v1\\lock9view\\build\\intermediates\\packaged_res\\debug\\values\\values.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "15",
+                        "endColumns": "24",
+                        "endOffsets": "818"
+                    }
+                }
+            ]
+        }
+    ]
+}

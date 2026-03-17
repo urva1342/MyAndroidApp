@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Glow effect -->
+    <item>
+        <shape android:shape="oval">
+            <size android:width="75dp" android:height="75dp"/>
+            <gradient
+                android:type="radial"
+                android:gradientRadius="60dp"
+                android:startColor="#DF7B6D"
+                android:endColor="#00FFD83B"/>
+        </shape>
+    </item>
+
+    <!-- Outer white ring -->
+    <item android:bottom="7dp" android:top="7dp" android:left="7dp" android:right="7dp">
+        <shape android:shape="oval">
+            <stroke android:width="4dp" android:color="#FCB59A"/>
+            <solid android:color="#00000000"/>
+        </shape>
+    </item>
+
+    <!-- Yellow middle -->
+    <item android:bottom="@dimen/_4sdp" android:top="@dimen/_4sdp" android:left="@dimen/_4sdp" android:right="@dimen/_4sdp">
+        <shape android:shape="oval">
+            <stroke android:width="8dp" android:color="#FCB59A"/>
+            <solid android:color="#00000000"/>
+        </shape>
+    </item>
+
+    <!-- Gold center -->
+    <item android:bottom="@dimen/_12sdp" android:top="@dimen/_12sdp" android:left="@dimen/_12sdp" android:right="@dimen/_12sdp">
+        <shape android:shape="oval">
+            <solid android:color="#DF7B6D"/>
+        </shape>
+    </item>
+
+</layer-list>

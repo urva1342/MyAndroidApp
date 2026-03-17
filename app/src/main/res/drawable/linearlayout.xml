@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt">
+    <item>
+        <shape>
+            <padding android:left="2dp" android:top="2dp" android:right="2dp" android:bottom="2dp"/>
+            <solid android:color="#00193e83"/>
+            <corners android:radius="@dimen/_15sdp"/>
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <padding android:left="2dp" android:top="2dp" android:right="2dp" android:bottom="2dp"/>
+            <solid android:color="#05193e83"/>
+            <corners android:radius="@dimen/_15sdp"/>
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <padding android:left="2dp" android:top="2dp" android:right="2dp" android:bottom="2dp"/>
+            <solid android:color="#0a193e83"/>
+            <corners android:radius="@dimen/_15sdp"/>
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <padding android:left="2dp" android:top="2dp" android:right="2dp" android:bottom="2dp"/>
+            <solid android:color="#0f193e83"/>
+            <corners android:radius="@dimen/_15sdp"/>
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <padding android:left="2dp" android:top="2dp" android:right="2dp" android:bottom="2dp"/>
+            <solid android:color="#14193e83"/>
+            <corners android:radius="@dimen/_15sdp"/>
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <gradient
+                android:centerColor="#823FC4"
+                android:endColor="#602EB5"
+                android:startColor="#A24EE2"/>
+            <stroke android:width="@dimen/_2sdp" android:color="#72589E"/>
+            <corners android:radius="@dimen/_15sdp"/>
+        </shape>
+    </item>
+</layer-list>

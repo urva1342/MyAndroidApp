@@ -1,0 +1,5 @@
+com.takwolf.android.lock9view.test.lock9view-androidTest-0 C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\build\generated\res\resValues\androidTest\debug
+com.takwolf.android.lock9view.test.lock9view-mergeDebugAndroidTestResources-1 C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.takwolf.android.lock9view.test.lock9view-mergeDebugAndroidTestResources-2 C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.takwolf.android.lock9view.test.lock9view-merged_res-3 C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\build\intermediates\merged_res\debugAndroidTest
+com.takwolf.android.lock9view.test.lock9view-packaged_res-4 C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\lock9view\build\intermediates\packaged_res\debug

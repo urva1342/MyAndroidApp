@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">App &amp; Screen Voice Lock</string>
+
+    <string name="admob_app_id">ca-app-pub-3940256099942544~3347511713</string>
+
+    <string name="pattern_lock">Pattern Lock</string>
+    <string name="pin_lock">Pin Lock</string>
+    <string name="pinlock_fingerprint">Use Fingerprint</string>
+    <string name="pinlock_firsttry">Wrong Pin Code: First Try</string>
+    <string name="pinlock_secondPin">Enter Pin Code Again</string>
+    <string name="pinlock_secondtry">Wrong Pin Code: Second Try</string>
+    <string name="pinlock_settitle">Set Pin Code</string>
+    <string name="pinlock_title">Enter Pin Code</string>
+    <string name="pinlock_tryagain">Pin Codes Are Not The Same</string>
+    <string name="pinlock_wrongpin">Wrong Pin code</string>
+    <string name="privacy">Privacy Policy</string>
+    <string name="rate_us">Rate Us</string>
+    <string name="rationale_message">we need permission for save your work into Storage</string>
+    <string name="rationale_title">Permission required</string>
+    <string name="right">✓</string>
+    <string name="create_password">DRAW YOUR PATTERN</string>
+    <string name="version_code">Version Code</string>
+    <string name="version_name">Version Name</string>
+    <string name="voice_lock">Voice Lock</string>
+    <string name="welcome">Welcome</string>
+    <string name="search_menu_title">Search</string>
+    <string name="set">Set</string>
+    <string name="set_current_time_password">Set Current Time Password</string>
+    <string name="set_lock">Set Lock</string>
+    <string name="set_password">Set Password</string>
+    <string name="set_theme">Set Theme</string>
+    <string name="share_app">Share App</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="license">License and Credits</string>
+    <string name="lock_service">Lock Service</string>
+    <string name="ad_free">Buy AdFree Version</string>
+    <string name="admob_consent">User Consent</string>
+    <string name="forgetpass">Forget Password?</string>
+    <string name="default_message">Message here</string>
+
+    <string name="off">Off</string>
+    <string name="on">On</string>
+    <string name="draw_pattern">Draw Pattern</string>
+    <string name="re_draw_pattern">Re-Draw Pattern</string>
+</resources>

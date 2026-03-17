@@ -1,0 +1,10 @@
+bot.box.appusage.test.appusagemonitor-appcompat-1.1.0-0 C:\Users\Urva Patel\.gradle\caches\8.10.2\transforms\189cb516c6f0fbe23e6874e3352df0b1\transformed\appcompat-1.1.0\res
+bot.box.appusage.test.appusagemonitor-core-1.1.0-1 C:\Users\Urva Patel\.gradle\caches\8.10.2\transforms\8cea887c38735c2e1931b4c1bb640c10\transformed\core-1.1.0\res
+bot.box.appusage.test.appusagemonitor-jetified-appcompat-resources-1.1.0-2 C:\Users\Urva Patel\.gradle\caches\8.10.2\transforms\9c8b49209e4811071c7022531163480a\transformed\jetified-appcompat-resources-1.1.0\res
+bot.box.appusage.test.appusagemonitor-jetified-core-1.7.0-3 C:\Users\Urva Patel\.gradle\caches\8.10.2\transforms\c21a57298b80c84f93bc3a3e756ac36b\transformed\jetified-core-1.7.0\res
+bot.box.appusage.test.appusagemonitor-jetified-tracing-1.1.0-4 C:\Users\Urva Patel\.gradle\caches\8.10.2\transforms\e44273da3d0b49aaf824bb2052110b24\transformed\jetified-tracing-1.1.0\res
+bot.box.appusage.test.appusagemonitor-androidTest-5 C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\appusagemonitor\build\generated\res\resValues\androidTest\debug
+bot.box.appusage.test.appusagemonitor-mergeDebugAndroidTestResources-6 C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\appusagemonitor\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+bot.box.appusage.test.appusagemonitor-mergeDebugAndroidTestResources-7 C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\appusagemonitor\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+bot.box.appusage.test.appusagemonitor-merged_res-8 C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\appusagemonitor\build\intermediates\merged_res\debugAndroidTest
+bot.box.appusage.test.appusagemonitor-packaged_res-9 C:\Users\Urva Patel\Downloads\VoiceLockUnlock_v1\appusagemonitor\build\intermediates\packaged_res\debug

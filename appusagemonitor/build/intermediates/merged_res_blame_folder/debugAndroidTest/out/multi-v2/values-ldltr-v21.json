@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "bot.box.appusage.test.appusagemonitor-mergeDebugAndroidTestResources-6:/values-ldltr-v21/values-ldltr-v21.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Urva Patel\\.gradle\\caches\\8.10.2\\transforms\\189cb516c6f0fbe23e6874e3352df0b1\\transformed\\appcompat-1.1.0\\res\\values-ldltr-v21\\values-ldltr-v21.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "112",
+                        "endOffsets": "163"
+                    }
+                }
+            ]
+        }
+    ]
+}

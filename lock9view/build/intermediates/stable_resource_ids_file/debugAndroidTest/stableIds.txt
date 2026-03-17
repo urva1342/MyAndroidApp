@@ -1,0 +1,13 @@
+com.takwolf.android.lock9view.test:styleable/Lock9View = 0x7f020000
+com.takwolf.android.lock9view.test:attr/lock9_vibrateTime = 0x7f01000b
+com.takwolf.android.lock9view.test:attr/lock9_spacing = 0x7f01000a
+com.takwolf.android.lock9view.test:attr/lock9_padding = 0x7f010009
+com.takwolf.android.lock9view.test:attr/lock9_nodeSize = 0x7f010007
+com.takwolf.android.lock9view.test:attr/lock9_nodeOnSrc = 0x7f010006
+com.takwolf.android.lock9view.test:attr/lock9_nodeOnAnim = 0x7f010005
+com.takwolf.android.lock9view.test:attr/lock9_nodeSrc = 0x7f010008
+com.takwolf.android.lock9view.test:attr/lock9_nodeAreaExpand = 0x7f010004
+com.takwolf.android.lock9view.test:attr/lock9_enableVibrate = 0x7f010001
+com.takwolf.android.lock9view.test:attr/lock9_lineWidth = 0x7f010003
+com.takwolf.android.lock9view.test:attr/lock9_lineColor = 0x7f010002
+com.takwolf.android.lock9view.test:attr/lock9_autoLink = 0x7f010000
